@@ -1,0 +1,1 @@
+console.log("Paws and Smile Foundation website loaded.");
